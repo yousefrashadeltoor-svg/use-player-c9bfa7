@@ -1,0 +1,22 @@
+{
+  "name": "USE PLAYER",
+  "short_name": "USE PLAYER",
+  "description": "USE PLAYER — Developed by Joseph MR. Offline-First Media, Video, PDF, OCR, Filters & Local Polar AI Suite.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09090d",
+  "theme_color": "#0ea5e9",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["music", "video", "multimedia", "productivity"],
+  "icons": [
+    {
+      "src": "/images/album-art.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
